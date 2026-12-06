@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تقرير بحثي عن الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين">
+  <title>الذكاء الاصطناعي التوليدي | Final Task</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--ink:#203449;--muted:#637789;--navy:#102b46;--blue:#286b96;--cyan:#65c3c8;--paper:#f2f6fa;--white:#fff;--line:#dce6ee;--shadow:0 14px 36px rgba(24,55,82,.08)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;font-size:16px;line-height:1.95}
+a{color:#176b9b;text-decoration:none}a:hover{text-decoration:underline}
+.hero{background:radial-gradient(circle at 15% 15%,rgba(101,195,200,.22),transparent 28%),linear-gradient(125deg,#102b46,#245b7d 65%,#347da6);color:white;padding:0 6% 64px}
+.topbar{max-width:1120px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18)}
+.brand{color:#fff;font-weight:800;font-size:19px}.nav-links{display:flex;gap:24px}.nav-links a{color:#e5f0f7;font-size:14px}
+.hero-content{max-width:900px;margin:0 auto;text-align:center;padding-top:58px}
+.eyebrow,.section-kicker{font-size:13px;font-weight:700;letter-spacing:.3px;color:#a8e3e2}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.35;margin:12px 0 0;font-weight:800}
+.hero-subtitle{font-size:clamp(19px,2.5vw,25px);color:#d9edf4;margin:5px 0 22px}
+.student-card{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;color:#e7f1f7;font-size:14px;margin:22px auto 28px}
+.primary-btn{border:0;border-radius:999px;background:var(--cyan);color:#102b46;padding:13px 27px;font:700 15px 'Cairo',sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.15);transition:transform .2s,background .2s}
+.primary-btn:hover{transform:translateY(-2px);background:#8bd9d9}.primary-btn:focus-visible{outline:3px solid white;outline-offset:4px}
+.welcome-message{min-height:30px;color:#dffafa;font-weight:700;margin:12px 0 0}
+.container{max-width:1060px;margin:-25px auto 50px;padding:0 18px;position:relative}
+.content-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,36px);margin-bottom:22px;box-shadow:var(--shadow)}
+.section-heading{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.section-heading h2{font-size:clamp(20px,3vw,26px);line-height:1.5;margin:0;color:var(--navy)}
+.section-kicker{color:var(--blue);margin:0 0 3px}
+.section-number{width:48px;height:48px;flex:0 0 48px;border-radius:14px;display:grid;place-items:center;background:#e8f4f6;color:#1e7180;font-weight:800}
+h3{color:#245b7d;margin:24px 0 8px;font-size:19px}p{margin:10px 0}strong{color:#174e73}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.feature{background:#f5f9fc;border:1px solid #e3edf3;border-radius:14px;padding:18px}
+.feature h3{font-size:17px;margin:8px 0 4px}.feature p{font-size:14px;color:var(--muted);margin:0}
+.feature-icon{font-size:26px}
+.illustration{text-align:center;margin:28px 0 18px}.illustration img{width:min(100%,700px);height:auto;border-radius:16px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.check-list{padding-right:22px}.check-list li{padding:4px 0}
+.table-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:570px}th,td{padding:13px 15px;text-align:right;border-bottom:1px solid var(--line)}th{background:#eaf3f8;color:var(--navy);font-weight:800}tbody tr:nth-child(even){background:#f8fbfd}tbody tr:last-child td{border-bottom:0}
+.reference-list{padding-right:22px}.reference-list li{padding:5px 0}.reference-list a{font-weight:600}
+footer{text-align:center;padding:26px 15px 38px;color:var(--muted);font-size:14px}footer p{margin:0 0 6px}
+@media(max-width:760px){.topbar{align-items:flex-start;gap:12px;padding:16px 0;flex-direction:column}.nav-links{gap:15px;flex-wrap:wrap}.hero{padding-bottom:55px}.hero-content{padding-top:38px}.student-card{flex-direction:column;gap:3px}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){body{font-size:15px}.feature-grid{grid-template-columns:1fr}.section-heading{align-items:flex-start}.section-number{width:40px;height:40px;flex-basis:40px}}
+
+</style>
+  <script defer>
+const welcomeButton = document.getElementById('welcomeBtn');
+const welcomeMessage = document.getElementById('welcomeMessage');
+
+welcomeButton.addEventListener('click', function () {
+  welcomeMessage.textContent = 'أهلًا وسهلًا بك! نتمنى لك قراءة ممتعة ومفيدة 🌟';
+  welcomeButton.textContent = 'شكرًا لزيارتك';
+});
+
+</script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <a class="brand" href="#home">تقارير تقنية</a>
+      <div class="nav-links">
+        <a href="#intro">المقدمة</a>
+        <a href="#uses">الاستخدامات</a>
+        <a href="#comparison">المقارنة</a>
+        <a href="#references">المراجع</a>
+      </div>
+    </nav>
+    <div class="hero-content" id="home">
+      <span class="eyebrow">تطبيقات الإنترنت والمنصات الإلكترونية</span>
+      <h1>الذكاء الاصطناعي التوليدي</h1>
+      <p class="hero-subtitle">كعامل مساعد للمطورين</p>
+      <div class="student-card">
+        <span>إعداد الطالبة: هيا محمد السيد عبد الحميد</span>
+        <span>الرقم الجامعي: 2500686</span>
+        <span>رقم السكشن: 175</span>
+      </div>
+      <button class="primary-btn" id="welcomeBtn" type="button">اضغط هنا للترحيب</button>
+      <p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-card" id="intro">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div><p class="section-kicker">ابدأ من هنا</p><h2>المقدمة ومفهوم الذكاء الاصطناعي التوليدي</h2></div>
+      </div>
+      <p>أصبحت تطبيقات الذكاء الاصطناعي جزءًا مهمًا من عالم التقنية، وامتد تأثيرها إلى مجال تطوير مواقع الويب والبرمجيات. ومن أبرز هذه التطبيقات الذكاء الاصطناعي التوليدي، الذي يستطيع إنتاج نصوص وأفكار وأكواد برمجية استجابةً للتعليمات التي يكتبها المستخدم.</p>
+      <p>يهدف هذا التقرير إلى توضيح مفهوم الذكاء الاصطناعي التوليدي، وشرح كيفية الاستفادة منه في مساعدة المطورين، خاصة المبتدئين، على فهم الأكواد وكتابتها وتحسينها، مع بيان أهمية مراجعة النتائج وعدم الاعتماد عليها بصورة كاملة.</p>
+      <h3>ما المقصود بالذكاء الاصطناعي التوليدي؟</h3>
+      <p>هو نوع من تقنيات الذكاء الاصطناعي يتعلم الأنماط من كميات كبيرة من البيانات، ثم يستخدم ما تعلمه لإنشاء محتوى جديد مثل النصوص والصور والأكواد. ويمكن للمستخدم التفاعل معه من خلال كتابة طلب واضح بلغة طبيعية، فيقدم إجابة أو اقتراحًا مناسبًا.</p>
+    </section>
+
+    <section class="content-card" id="uses">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div><p class="section-kicker">التطبيقات العملية</p><h2>كيف يساعد الذكاء الاصطناعي المطورين؟</h2></div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon">⌨️</span><h3>شرح الأكواد</h3><p>توضيح وظيفة الأوامر البرمجية وشرحها خطوة بخطوة بلغة بسيطة.</p></article>
+        <article class="feature"><span class="feature-icon">🧩</span><h3>توليد أمثلة</h3><p>اقتراح أمثلة أولية بلغات مثل HTML وCSS وJavaScript.</p></article>
+        <article class="feature"><span class="feature-icon">🔎</span><h3>اكتشاف الأخطاء</h3><p>المساعدة في فهم رسائل الخطأ واقتراح أسباب وحلول محتملة.</p></article>
+        <article class="feature"><span class="feature-icon">🚀</span><h3>تحسين الكود</h3><p>اقتراح تنظيم أفضل للكود وإضافة التعليقات والتوثيق.</p></article>
+      </div>
+      <figure class="illustration">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgOTAwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiPgo8dGl0bGUgaWQ9InRpdGxlIj7Yp9mE2LDZg9in2KEg2KfZhNin2LXYt9mG2KfYudmKINmI2YXYs9in2LnYr9ipINin2YTZhdi32YjYsTwvdGl0bGU+PGRlc2MgaWQ9ImRlc2MiPti02KfYtNipINio2LHZhdis2Kkg2YjYsdmF2LIg2YXYs9in2LnYryDYsNmD2Yo8L2Rlc2M+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZWFmNGZiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDVlOGY0Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InNjcmVlbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxNzMyNGQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNDViN2QiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjkwMCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSI3MzAiIGN5PSI5MCIgcj0iNjAiIGZpbGw9IiNjMmRkZWMiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIzMzAiIHI9IjgwIiBmaWxsPSIjZDRlN2YyIi8+CjxyZWN0IHg9IjEwNSIgeT0iNjUiIHdpZHRoPSI1MjAiIGhlaWdodD0iMjkwIiByeD0iMTgiIGZpbGw9InVybCgjc2NyZWVuKSIvPjxyZWN0IHg9IjEwNSIgeT0iNjUiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDIiIHJ4PSIxOCIgZmlsbD0iIzEwMjgzZCIvPgo8Y2lyY2xlIGN4PSIxMzUiIGN5PSI4NiIgcj0iNyIgZmlsbD0iI2YyOGI4MiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9Ijg2IiByPSI3IiBmaWxsPSIjZmJiYzRiIi8+PGNpcmNsZSBjeD0iMTg1IiBjeT0iODYiIHI9IjciIGZpbGw9IiM4MWM5OTUiLz4KPGcgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2U2ZjRmYiI+PHRleHQgeD0iMTUwIiB5PSIxNjAiPiZsdDtodG1sJmd0OzwvdGV4dD48dGV4dCB4PSIxODAiIHk9IjIxMCIgZmlsbD0iIzhmZDNmNCI+Jmx0O2JvZHkmZ3Q7PC90ZXh0Pjx0ZXh0IHg9IjIxMCIgeT0iMjYwIiBmaWxsPSIjZjRkNThkIj5BSSBmb3IgZGV2ZWxvcGVyczwvdGV4dD48dGV4dCB4PSIxODAiIHk9IjMxMCIgZmlsbD0iIzhmZDNmNCI+Jmx0Oy9ib2R5Jmd0OzwvdGV4dD48L2c+CjxjaXJjbGUgY3g9Ijc0NSIgY3k9IjIwNSIgcj0iODIiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzI4NmI5NiIgc3Ryb2tlLXdpZHRoPSI4Ii8+PHBhdGggZD0iTTcwMCAyMDUgUTcxMCAxNDUgNzQ1IDE3MCBRNzg1IDE0NSA3OTAgMjA1IFE3OTUgMjYwIDc0NSAyNzUgUTY5NSAyNjAgNzAwIDIwNVoiIGZpbGw9IiNkY2VlZjgiIHN0cm9rZT0iIzI4NmI5NiIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHBhdGggZD0iTTcyMCAyMDcgTDc0MCAyMjggTDc3NSAxODUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI4NmI5NiIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHRleHQgeD0iNDUwIiB5PSIzOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJUYWhvbWEsQXJpYWwiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IiMxNzMyNGQiPtin2YTYsNmD2KfYoSDYp9mE2KfYtdi32YbYp9i52Yog2KfZhNiq2YjZhNmK2K/ZiiDZhdiz2KfYudivINmE2YTZhdi32YjYsdmK2YY8L3RleHQ+PC9zdmc+Cg==" alt="رسم توضيحي لمطور يستخدم الذكاء الاصطناعي في كتابة الأكواد">
+        <figcaption>الذكاء الاصطناعي التوليدي أداة مساعدة في تعلم البرمجة وتطوير الويب.</figcaption>
+      </figure>
+      <h3>أمثلة تطبيقية</h3>
+      <ul class="check-list">
+        <li><strong>إنشاء صفحة HTML:</strong> طلب نموذج صفحة يحتوي على عنوان وفقرة وزر، مع شرح وظيفة كل عنصر.</li>
+        <li><strong>تنسيق الصفحة باستخدام CSS:</strong> اقتراح ألوان وخطوط ومسافات تجعل التصميم أكثر وضوحًا.</li>
+        <li><strong>فهم خطأ برمجي:</strong> شرح رسالة الخطأ واقتراح خطوات لفحص المشكلة وتجربة الحل.</li>
+      </ul>
+    </section>
+
+    <section class="content-card" id="comparison">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div><p class="section-kicker">ملخص سريع</p><h2>جدول دور الذكاء الاصطناعي في مساعدة المطور</h2></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>المهمة</th><th>كيف يساعد؟</th><th>دور المطور</th></tr></thead>
+          <tbody>
+            <tr><td>كتابة HTML</td><td>اقتراح هيكل أولي للصفحة</td><td>مراجعة العناصر وتجربة الصفحة</td></tr>
+            <tr><td>تنسيق CSS</td><td>اقتراح ألوان وخطوط ومسافات</td><td>اختبار التصميم على أحجام شاشات مختلفة</td></tr>
+            <tr><td>تصحيح الأخطاء</td><td>شرح رسالة الخطأ واقتراح أسباب محتملة</td><td>فحص السبب وتجربة الحل عمليًا</td></tr>
+            <tr><td>تحسين الكود</td><td>اقتراح تنظيم وتعليقات أوضح</td><td>التأكد من عدم تغيير وظيفة البرنامج</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <div><p class="section-kicker">استخدام واعٍ</p><h2>التحديات والاستخدام المسؤول</h2></div>
+      </div>
+      <ul class="check-list">
+        <li>قد ينتج الذكاء الاصطناعي كودًا غير صحيح أو لا يناسب متطلبات المشروع.</li>
+        <li>قد تكون بعض الإجابات غير محدثة أو لا تراعي إصدار اللغة أو الأداة المستخدمة.</li>
+        <li>قد تظهر ثغرات أمنية أو مشكلات في الأداء إذا استُخدم الكود دون مراجعة.</li>
+        <li>ينبغي عدم إدخال بيانات شخصية أو كلمات مرور أو ملفات سرية في الطلبات.</li>
+      </ul>
+      <h3>الخاتمة</h3>
+      <p>يساعد الذكاء الاصطناعي التوليدي المطورين على التعلم وتسريع بعض المهام، مثل شرح الأكواد واقتراح الحلول وكتابة الأمثلة. ومع ذلك، لا يغني عن المعرفة البرمجية أو التفكير النقدي أو الاختبار. وتتحقق الاستفادة الحقيقية منه عندما يُستخدم كمساعد يتعلم منه المطور ويتحقق من نتائجه.</p>
+    </section>
+
+    <section class="content-card" id="references">
+      <div class="section-heading">
+        <span class="section-number">05</span>
+        <div><p class="section-kicker">للاطلاع والتوسع</p><h2>المراجع</h2></div>
+      </div>
+      <ul class="reference-list">
+        <li><a href="https://developers.openai.com/api/docs/guides/code-generation" target="_blank" rel="noopener">OpenAI – Code generation</a></li>
+        <li><a href="https://developers.openai.com/api/docs/guides/prompt-engineering" target="_blank" rel="noopener">OpenAI – Prompt engineering</a></li>
+        <li><a href="https://docs.cloud.google.com/gemini/docs/codeassist/overview" target="_blank" rel="noopener">Google Cloud – Gemini Code Assist overview</a></li>
+        <li><a href="https://developer.android.com/studio/gemini/faq" target="_blank" rel="noopener">Android Developers – Gemini FAQ</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><p>تم إعداد الصفحة باستخدام HTML وCSS وJavaScript</p><a href="#home">العودة إلى أعلى الصفحة ↑</a></footer>
+</body>
+</html>
